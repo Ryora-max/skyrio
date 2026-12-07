@@ -133,7 +133,7 @@ body {
 }
 #sun {
   position: absolute;
-  left: var(--sun-x);
+  left: clamp(58px, var(--sun-x), calc(100% - 58px));
   top: var(--sun-y);
   width: clamp(70px, 9vw, 120px);
   aspect-ratio: 1;
@@ -147,7 +147,7 @@ body {
 }
 #moon {
   position: absolute;
-  left: var(--moon-x);
+  left: clamp(46px, var(--moon-x), calc(100% - 46px));
   top: var(--moon-y);
   width: clamp(56px, 7vw, 92px);
   aspect-ratio: 1;
@@ -1077,12 +1077,20 @@ footer p + p { margin-top: 6px; }
   .skill-compare { grid-template-columns: 1fr; }
   .contact-grid { grid-template-columns: 1fr; max-width: 420px; }
 
-  .week {
-    width: min(78%, 420px);
-  }
-  .week:nth-child(odd) { margin-left: 0; }
-  .week:nth-child(even) { margin-right: 0; }
-  .journey { min-height: 2100px; }
+  /* mobile: luruskan semuanya — zigzag & tilt dibaca sebagai "miring"
+     di layar kecil, bukan sebagai candaan visual */
+  .weeks { gap: 34px; padding-block: 40px 24px; }
+  .week { width: 100%; }
+  .week:nth-child(odd) { align-self: stretch; margin-left: 0; }
+  .week:nth-child(even) { align-self: stretch; margin-right: 0; }
+  .week-num, .about-notes, .photo-note { rotate: 0deg; }
+  .journey { min-height: 0; }
+
+  /* chip waktu lebih kecil dan lebih kalem agar tidak menutupi teks */
+  .time-chip { font-size: 0.68rem; padding: 5px 9px; opacity: 0.9; }
+
+  /* bulan lebih kecil di layar sempit */
+  #moon { width: clamp(44px, 12vw, 64px); }
 
   .sbar {
     grid-template-columns: 1fr auto;
