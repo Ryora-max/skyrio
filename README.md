@@ -1,4 +1,6 @@
-# Portfolio Langit 🛫
+# Portfolio Langit 🛫 — Skyrio
+
+**Live: https://ryora-max.github.io/skyrio/** (GitHub Pages, repo: `Ryora-max/skyrio`)
 
 Website portfolio perjalanan magang dengan konsep **langit sebagai simbol kebebasan**:
 scroll ke bawah = waktu berjalan, dari **fajar** di hero sampai **malam berbintang** di kontak.
