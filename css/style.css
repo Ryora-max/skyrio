@@ -1068,6 +1068,8 @@ footer p + p { margin-top: 6px; }
     gap: 44px;
   }
   .hero-tagline, .hero-sub { margin-inline: auto; }
+  /* nama tetap satu baris: font menyusut mengikuti lebar layar kecil */
+  h1 { font-size: clamp(1.85rem, 8.6vw, 2.6rem); }
   .hero-photo { order: -1; margin-top: 8px; }
   .photo-ring { width: clamp(170px, 44vw, 230px); }
 
@@ -1282,6 +1284,14 @@ footer p + p { margin-top: 6px; }
   animation: runway-glow 3s ease-in-out infinite;
 }
 @keyframes runway-glow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+
+/* anchor scroll: beri ruang nav sticky di atas judul section */
+section { scroll-margin-top: 84px; }
+
+/* teks malam tetap terbaca walau melintas di atas bulan terang */
+#kontak h2, #kontak .sec-lede, #kontak .sec-kicker {
+  text-shadow: 0 1px 16px rgba(5, 8, 28, 0.6), 0 0 4px rgba(5, 8, 28, 0.4);
+}
 
 @media (max-width: 768px) {
   .week { flex-direction: column; }
