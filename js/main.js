@@ -138,7 +138,18 @@ const rgba = (c) => `rgba(${Math.round(c[0])}, ${Math.round(c[1])}, ${Math.round
 
 const timeClockEl = document.getElementById("time-clock");
 const timePeriodEl = document.getElementById("time-period");
+const timeAltEl = document.getElementById("time-alt");
 let currentTimeText = "";
+
+// tint halus foto hero per palet langit (rgba)
+const TINTS = {
+  dawn: [255, 150, 90, 0.16],
+  morning: [255, 255, 255, 0],
+  midday: [190, 225, 255, 0.1],
+  golden: [255, 170, 80, 0.26],
+  dusk: [150, 90, 140, 0.26],
+  night: [90, 120, 210, 0.3],
+};
 
 function setTimeLabel(text) {
   // format data-time: "05.24 · Fajar" — dipisah agar di layar kecil
@@ -210,6 +221,14 @@ function skyAtScroll(scrollY) {
   }
   applySky(p, timeText);
   setActiveNav(activeId);
+
+  // tint foto hero mengikuti palet yang sedang aktif
+  const tt = scrollY <= anchors[0].pos || A === B ? 0 : smooth(clamp01((scrollY - A.pos) / (B.pos - A.pos)));
+  const ta = TINTS[A.key], tb = TINTS[B.key];
+  rootStyle.setProperty(
+    "--photo-tint",
+    `rgba(${Math.round(lerp(ta[0], tb[0], tt))}, ${Math.round(lerp(ta[1], tb[1], tt))}, ${Math.round(lerp(ta[2], tb[2], tt))}, ${lerp(ta[3], tb[3], tt).toFixed(3)})`
+  );
 }
 
 /* ════════════════════════════════════════════════════════════
@@ -389,6 +408,11 @@ function onScroll() {
     skyAtScroll(y);
     updatePlane(y);
     updateStarLoop();
+    // altimeter: 0 ft di darat, 33.000 ft di ketinggian jelajah
+    const max = document.body.scrollHeight - window.innerHeight;
+    const ft = Math.round((max > 0 ? clamp01(y / max) : 0) * 330);
+    timeAltEl.textContent = ft ? ` · ${ft * 100} ft` : "";
+    checkFlightData();
     ticking = false;
   });
 }
@@ -451,6 +475,29 @@ console.log(
 console.log(
   "Website ini dibangun tanpa framework — setiap barisnya bisa dijelaskan. Coba ketik \"terbang\" di halaman ini."
 );
+
+/* ════════════════════════════════════════════════════════════
+   9. STRIP STATISTIK — angka menghitung naik saat terlihat
+   ════════════════════════════════════════════════════════════ */
+const fdEl = document.querySelector(".flight-data");
+let fdDone = false;
+function checkFlightData() {
+  if (fdDone || !fdEl) return;
+  if (fdEl.getBoundingClientRect().top > window.innerHeight * 0.88) return;
+  fdDone = true;
+  const nums = fdEl.querySelectorAll(".fd-num");
+  const t0 = performance.now();
+  const dur = reducedMotion ? 0 : 1400;
+  const tick = (now) => {
+    const k = dur ? Math.min(1, (now - t0) / dur) : 1;
+    const ease = 1 - Math.pow(1 - k, 3);
+    nums.forEach((n) => {
+      n.textContent = Math.round(+n.dataset.count * ease) + (n.dataset.suffix || "");
+    });
+    if (k < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
 
 /* ════════════════════════════════════════════════════════════
    MULAI

@@ -8,6 +8,9 @@
   <meta property="og:title" content="Skyrio — Perjalanan Magang di Langit Terbuka" />
   <meta property="og:description" content="Dari fajar pertama magang sampai langit malam hari terakhir. Ini ceritanya — jujur, dengan bukti." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ryora-max.github.io/skyrio/" />
+  <meta property="og:image" content="https://ryora-max.github.io/skyrio/assets/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#7fa8d9" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 
@@ -76,7 +79,7 @@
         <path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>
       </g>
     </svg>
-    <span id="time-label"><span id="time-clock">05.24</span><span id="time-period">&nbsp;· Fajar</span></span>
+    <span id="time-label"><span id="time-clock">05.24</span><span id="time-period">&nbsp;· Fajar</span><span id="time-alt"></span></span>
   </div>
 
   <main>
@@ -100,6 +103,7 @@
                  Tidak perlu mengubah kode apa pun — lihat README. -->
             <img src="assets/foto.jpg" alt="Foto diri Ahmad Rio Prawiro" width="300" height="300"
                  onerror="this.onerror=null;this.src='assets/foto-placeholder.svg';" />
+            <i class="photo-tint" aria-hidden="true"></i>
           </div>
           <figcaption class="photo-note">hari pertama berani memandang ke atas</figcaption>
         </figure>
@@ -152,7 +156,7 @@
       <div class="wrap">
         <p class="sec-kicker reveal">12.00 — langit paling terang, kerja paling serius</p>
         <h2 id="proyek-h" class="reveal">Yang Kubangun Selama Magang</h2>
-        <p class="sec-lede reveal">Tiga proyek magang di BeOne, dua proyek mandiri di luar jam kantor — semuanya nyata, semuanya bisa dicek. Detail teknis internal perusahaan sengaja tidak kutampilkan; yang penting ceritanya, bukan rahasianya.</p>
+        <p class="sec-lede reveal">Tiga proyek magang di BeOne — semuanya nyata, semuanya bisa dicek jejak commit-nya. Detail teknis internal perusahaan sengaja tidak kutampilkan; yang penting ceritanya, bukan rahasianya.</p>
 
         <div class="projects">
           <!-- ═══ PROYEK 1 — BeOne Gateway ═══ -->
@@ -169,11 +173,11 @@
               </div>
               <div class="p-block">
                 <h4>Peranku</h4>
-                <p>Fullstack lintas tiga repo: backend Node.js/TypeScript, frontend web React, dan aplikasi mobile Flutter. Aku masuk ke produk tim yang sudah berjalan — tantangan pertama bukan menulis kode, tapi membaca arsitektur orang lain sampai paham.</p>
+                <p>Backend Node.js/TypeScript dan frontend web React — dengan sentuhan di sisi mobile Flutter. Aku masuk ke produk tim yang sudah berjalan — tantangan pertama bukan menulis kode, tapi membaca arsitektur orang lain sampai paham.</p>
               </div>
               <div class="p-block">
                 <h4>Proses</h4>
-                <p>Puncaknya: fitur mention @nama dan quote-reply yang kubangun end-to-end dalam satu minggu — kontrak API di backend, tampil di web, sampai render bubble chat di Flutter. Belajar menangani hal yang tidak diajarkan kampus: sesi zombie, auto-reconnect, dan pesan yang hilang saat timeout.</p>
+                <p>Puncaknya: fitur mention @nama dan quote-reply yang kubangun dalam satu minggu — dari kontrak API di backend sampai tampil di web, sementara sisi mobile-nya diteruskan rekan tim di commit berikutnya. Belajar menangani hal yang tidak diajarkan kampus: sesi zombie, auto-reconnect, dan pesan yang hilang saat timeout.</p>
               </div>
               <div class="p-block">
                 <h4>Hasil</h4>
@@ -245,65 +249,6 @@
             </ul>
           </article>
 
-          <!-- ═══ PROYEK 4 — Analitik Data (mandiri) ═══ -->
-          <article class="project reveal">
-            <header>
-              <h3>Analitik Data — 3 Project End-to-End</h3>
-              <span class="project-tag">Mandiri · Data Analytics</span>
-            </header>
-            <p class="project-lede">Tiga project analytics lengkap di <a href="https://github.com/Ryora-max" target="_blank" rel="noopener noreferrer">GitHub-ku</a> — dari data mentah sampai statistik, model, dashboard, dan rekomendasi.</p>
-            <div class="project-body">
-              <div class="p-block">
-                <h4>Masalah</h4>
-                <p>Tiga pertanyaan besar tanpa jawaban: bagaimana pola pendaftar kampusku 2019–2025? Bagaimana konsultan ERP memenangkan proyek? Skill apa yang sebenarnya dicari pasar kerja digital Indonesia?</p>
-              </div>
-              <div class="p-block">
-                <h4>Peranku</h4>
-                <p>Semuanya — scraping, cleaning, SQL, statistik inferensial, model machine learning, dashboard Streamlit, dan laporan eksekutif. Dikerjakan malam dan akhir pekan, di sela-sela magang.</p>
-              </div>
-              <div class="p-block">
-                <h4>Proses</h4>
-                <p>Data kampus dan perusahaan kubuat sintetis-terkalibrasi — rahasia tetap rahasia. Data pasar kerja justru riil: 1.630 lowongan hasil scraping Kalibrr dan LinkedIn, lengkap dengan dokumentasi keterbatasannya. Angka di README dihasilkan script, bukan tulisan tangan.</p>
-              </div>
-              <div class="p-block">
-                <h4>Hasil</h4>
-                <p>Temuan nyata: 69% lowongan digital Indonesia terkonsentrasi di DKI Jakarta; referral mengalahkan telemarketing 53,5% lawan 17,1% dalam memenangkan proyek ERP; dan model early-warning dropout yang jujur diakui belum sempurna — AUC 0,62 itu ruang tumbuh, bukan kegagalan.</p>
-              </div>
-            </div>
-            <ul class="stack" aria-label="Teknologi yang dipakai">
-              <li>Python</li><li>pandas</li><li>SQL</li><li>scikit-learn</li><li>Streamlit</li><li>Plotly</li>
-            </ul>
-          </article>
-
-          <!-- ═══ PROYEK 5 — aplikasi couple (mandiri) ═══ -->
-          <article class="project reveal">
-            <header>
-              <h3>Ryora-Heart &amp; Ryora-Watch</h3>
-              <span class="project-tag">Mandiri · Passion Project</span>
-            </header>
-            <p class="project-lede">Aplikasi untuk pasangan jarak jauh — karena rindu adalah masalah teknis yang layak di-code-kan.</p>
-            <div class="project-body">
-              <div class="p-block">
-                <h4>Masalah</h4>
-                <p>LDR itu berat: jarak, waktu, dan rindu tidak punya tombol snooze. Solusi di luar sana tidak ada yang cukup personal — jadi kubangun sendiri.</p>
-              </div>
-              <div class="p-block">
-                <h4>Peranku</h4>
-                <p>Satu orang, semua peran: desain, kode, integrasi AI, deploy, dan QA lapangan oleh pengguna paling kritis sedunia.</p>
-              </div>
-              <div class="p-block">
-                <h4>Proses</h4>
-                <p>Ryora-Heart: galeri kenangan, countdown ketemu, typing indicator. Ryora-Watch versi lebih berani: cuaca dua kota, peta berdua, AI live mode — 100 commit dalam 8 hari, rekor pribadiku.</p>
-              </div>
-              <div class="p-block">
-                <h4>Hasil</h4>
-                <p>Dipakai setiap hari. Tidak semua proyek harus punya ribuan pengguna — satu pengguna yang tersenyum tiap membukanya sudah cukup jadi alasan menulis baris berikutnya.</p>
-              </div>
-            </div>
-            <ul class="stack" aria-label="Teknologi yang dipakai">
-              <li>TypeScript</li><li>JavaScript</li><li>PWA</li><li>Integrasi AI</li>
-            </ul>
-          </article>
         </div>
       </div>
     </section>
@@ -334,46 +279,110 @@
 
           <div class="weeks">
             <article class="week reveal">
-              <span class="week-num">Minggu 1–3</span>
-              <h3>Membaca sebelum menulis</h3>
-              <p>Tiga minggu pertama: nol commit atas namaku. Hanya membaca kode produk yang sudah berjalan, memahami arsitektur tim, dan menelan rasa insecure pelan-pelan. Ternyata itu investasi, bukan stagnasi.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 1–3</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Membaca sebelum menulis</h3>
+                <p>Tiga minggu pertama: nol commit atas namaku. Hanya membaca kode produk yang sudah berjalan, memahami arsitektur tim, dan menelan rasa insecure pelan-pelan. Ternyata itu investasi, bukan stagnasi.</p>
+              </div>
             </article>
             <article class="week reveal">
-              <span class="week-num">Minggu 4–5</span>
-              <h3>Pembuktian kecil</h3>
-              <p>Task pertama: B1TEST, tool QC web internal, dari nol. Pipeline CI pertama yang hijau rasanya seperti gol pertama. Mulai berani commit dengan nama sendiri.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 4–5</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Pembuktian kecil</h3>
+                <p>Task pertama: B1TEST, tool QC web internal, dari nol. Pipeline CI pertama yang hijau rasanya seperti gol pertama. Mulai berani commit dengan nama sendiri.</p>
+              </div>
             </article>
             <article class="week reveal">
-              <span class="week-num">Minggu 6–8</span>
-              <h3>Dipercaya pegang frontend</h3>
-              <p>Merombak frontend BeOne Gateway: redesign, 53 perbaikan dalam seminggu — dan menemukan hash PIN terekspos di UI, lalu menambalnya. Pertama kalinya karyaku menyentuh produk yang dipakai orang sungguhan.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 6–8</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Dipercaya pegang frontend</h3>
+                <p>Merombak frontend BeOne Gateway: redesign, 53 perbaikan dalam seminggu — dan menemukan hash PIN terekspos di UI, lalu menambalnya. Pertama kalinya karyaku menyentuh produk yang dipakai orang sungguhan.</p>
+              </div>
             </article>
             <article class="week week-fail reveal">
-              <span class="week-num">Minggu 9–11</span>
-              <h3>Minggu tes merah</h3>
-              <p><strong>Jujur:</strong> ini minggu terberat. Membangun 672 test audit, tapi sempat 22 test gagal sekaligus. Login test yang flaky, fixture yang tidak sengaja ter-commit. Seminggu lebih banyak merah daripada hijau — kubenahi satu per satu sampai bersih.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 9–11</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Minggu tes merah</h3>
+                <p><strong>Jujur:</strong> ini minggu terberat. Membangun 672 test audit, tapi sempat 22 test gagal sekaligus. Login test yang flaky, fixture yang tidak sengaja ter-commit. Seminggu lebih banyak merah daripada hijau — kubenahi satu per satu sampai bersih.</p>
+              </div>
             </article>
             <article class="week reveal">
-              <span class="week-num">Minggu 12–13</span>
-              <h3>Turun ke mobile</h3>
-              <p>Mulai pegang aplikasi Flutter: voice note, cache offline, bubble media. Sekaligus merintis konsol baru untuk BeOne Routing. Dua dunia baru dalam dua minggu — kepala penuh, tapi senang.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 12–13</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Turun ke mobile</h3>
+                <p>Mulai pegang aplikasi Flutter: voice note, cache offline, bubble media. Sekaligus merintis konsol baru untuk BeOne Routing. Dua dunia baru dalam dua minggu — kepala penuh, tapi senang.</p>
+              </div>
             </article>
             <article class="week week-fail reveal">
-              <span class="week-num">Minggu 14–17</span>
-              <h3>Revert yang mengajarkan</h3>
-              <p><strong>Jujur:</strong> di tengah membangun konsol multi-tenant dan 2FA, ada commit yang terpaksa ku-revert karena salah membaca kontrak API. Malu. Tapi sejak itu aku tidak pernah lagi menulis kode sebelum membaca kontraknya.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 14–17</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Revert yang mengajarkan</h3>
+                <p><strong>Jujur:</strong> di tengah membangun konsol multi-tenant dan 2FA, ada commit yang terpaksa ku-revert karena salah membaca kontrak API. Malu. Tapi sejak itu aku tidak pernah lagi menulis kode sebelum membaca kontraknya.</p>
+              </div>
             </article>
             <article class="week reveal">
-              <span class="week-num">Minggu 18–21</span>
-              <h3>Fullstack sesungguhnya</h3>
-              <p>Fitur mention &amp; reply end-to-end: backend, web, mobile — tiga repo, satu minggu. Rekor pribadi: 100 commit dalam seminggu. Mulai paham rasanya memikul sistem yang kalau rusak, ada agen sungguhan yang tidak bisa bekerja.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 18–21</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Fullstack sesungguhnya</h3>
+                <p>Fitur mention &amp; reply end-to-end: kontrak di backend, tampil di web — rekan tim meneruskan ke mobile. Puncak produktivitas: 61 commit dalam seminggu. Mulai paham rasanya memikul sistem yang kalau rusak, ada agen sungguhan yang tidak bisa bekerja.</p>
+              </div>
             </article>
             <article class="week reveal">
-              <span class="week-num">Minggu 22+</span>
-              <h3>Menjaga langit tetap cerah</h3>
-              <p>Hardening production: CVE yang menghadang deploy, membangun watchdog untuk insiden inbound, security audit dari 38 turun ke 23 vulnerability. Sambil menulis portfolio ini — bukan akhir, cuma ganti ketinggian jelajah.</p>
+              <div class="bp-stub">
+                <span class="bp-airline">Skyrio Air</span>
+                <span class="bp-route"><b>POL</b><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#i-plane"/></svg><b>BOS</b></span>
+                <span class="week-num">Minggu 22+</span>
+                <i class="bp-code" aria-hidden="true"></i>
+              </div>
+              <div class="bp-main">
+                <h3>Menjaga langit tetap cerah</h3>
+                <p>Hardening production: CVE yang menghadang deploy, membangun watchdog untuk insiden inbound, security audit dari 38 turun ke 23 vulnerability. Sambil menulis portfolio ini — bukan akhir, cuma ganti ketinggian jelajah.</p>
+              </div>
             </article>
           </div>
+        </div>
+
+        <!-- strip statistik: angka menghitung naik saat terlihat -->
+        <div class="flight-data reveal" aria-label="Ringkasan data penerbangan">
+          <div class="fd-item"><span class="fd-num" data-count="22">0</span><span class="fd-label">minggu jelajah</span></div>
+          <div class="fd-item"><span class="fd-num" data-count="280" data-suffix="+">0</span><span class="fd-label">commit terverifikasi</span></div>
+          <div class="fd-item"><span class="fd-num" data-count="6">0</span><span class="fd-label">repo lintas stack</span></div>
+          <div class="fd-item"><span class="fd-num" data-count="61">0</span><span class="fd-label">commit — minggu puncak</span></div>
         </div>
       </div>
     </section>
@@ -484,6 +493,22 @@
           Kirim pesawat kertas ke aku
         </button>
         <p class="send-hint">(dia benar-benar terbang — coba klik)</p>
+
+        <!-- konstelasi: bintang membentuk siluet pesawat kertas -->
+        <svg class="constellation reveal" viewBox="0 0 420 270" aria-hidden="true">
+          <polyline class="cs-line" points="55,125 365,45 290,205 185,155 55,125" />
+          <polyline class="cs-line" points="185,155 365,45" />
+          <g class="cs-stars">
+            <circle cx="55" cy="125" r="4"/><circle cx="365" cy="45" r="4.5"/>
+            <circle cx="290" cy="205" r="4"/><circle cx="185" cy="155" r="3.5"/>
+            <circle cx="120" cy="75" r="2.5"/><circle cx="345" cy="140" r="2.5"/>
+            <circle cx="230" cy="60" r="2"/><circle cx="90" cy="205" r="2"/>
+          </g>
+          <text class="cs-label" x="405" y="30" text-anchor="end">rasi skyrio</text>
+        </svg>
+
+        <!-- landasan pacu: ujung perjalanan, pesawat mendarat -->
+        <div class="runway" aria-hidden="true"><i class="rw-cl"></i></div>
       </div>
     </section>
   </main>
