@@ -1070,6 +1070,11 @@ footer p + p { margin-top: 6px; }
   .hero-tagline, .hero-sub { margin-inline: auto; }
   /* nama tetap satu baris: font menyusut mengikuti lebar layar kecil */
   h1 { font-size: clamp(1.85rem, 8.6vw, 2.6rem); }
+  /* konten hero disisihkan dari zona scroll-cue — jendela sempit-pendek
+     membuat teks meluas sampai menimpa pesawat "terbang ke bawah" */
+  #hero { padding-bottom: 150px; }
+  /* matahari diperkecil di layar kecil agar tidak menutupi teks */
+  #sun { width: clamp(46px, 10vw, 64px); }
   .hero-photo { order: -1; margin-top: 8px; }
   .photo-ring { width: clamp(170px, 44vw, 230px); }
 
