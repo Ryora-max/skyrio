@@ -1,28 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Placeholder foto diri">
-  <defs>
-    <linearGradient id="phsky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7fa8d9"/>
-      <stop offset="0.55" stop-color="#c79bc0"/>
-      <stop offset="1" stop-color="#ffd9a0"/>
-    </linearGradient>
-  </defs>
-  <rect width="400" height="400" fill="url(#phsky)"/>
-  <!-- awan-awan kecil -->
-  <g fill="#ffffff" opacity="0.55">
-    <ellipse cx="80" cy="110" rx="46" ry="20"/>
-    <ellipse cx="110" cy="98" rx="34" ry="18"/>
-    <ellipse cx="320" cy="80" rx="40" ry="16"/>
-    <ellipse cx="345" cy="70" rx="28" ry="13"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Placeholder foto diri" shape-rendering="crispEdges">
+  <rect width="400" height="400" fill="#070a16"/>
+  <rect x="18" y="18" width="364" height="364" fill="#151b31" stroke="#425078" stroke-width="10"/>
+  <g fill="#263d63">
+    <rect x="52" y="242" width="296" height="86"/>
+    <rect x="74" y="214" width="66" height="28"/>
+    <rect x="156" y="190" width="92" height="52"/>
+    <rect x="264" y="218" width="70" height="24"/>
   </g>
-  <!-- siluet orang -->
-  <g fill="#33406e">
-    <circle cx="200" cy="168" r="62"/>
-    <path d="M200 238c-72 0-118 44-126 112h252c-8-68-54-112-126-112z"/>
+  <g fill="#4cc9f0" opacity="0.55">
+    <rect x="64" y="64" width="48" height="12"/>
+    <rect x="76" y="52" width="24" height="24"/>
+    <rect x="272" y="82" width="58" height="14"/>
+    <rect x="286" y="70" width="28" height="26"/>
   </g>
-  <!-- pesawat kertas kecil -->
-  <g transform="translate(296,150) rotate(-12)">
-    <path d="M0 12 L52 0 L40 34 L28 20 Z" fill="#ffffff"/>
-    <path d="M0 12 L52 0 L28 20 Z" fill="#dbe7f5"/>
+  <g fill="#f6edd8">
+    <rect x="164" y="108" width="72" height="72"/>
+    <rect x="144" y="196" width="112" height="92"/>
   </g>
-  <text x="200" y="352" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#eef2ff" opacity="0.9">ganti dengan fotomu</text>
+  <g fill="#11131d">
+    <rect x="150" y="86" width="100" height="28"/>
+    <rect x="138" y="106" width="24" height="58"/>
+    <rect x="238" y="106" width="24" height="58"/>
+    <rect x="174" y="136" width="10" height="10"/>
+    <rect x="216" y="136" width="10" height="10"/>
+  </g>
+  <rect x="144" y="196" width="112" height="92" fill="#151a24"/>
+  <rect x="154" y="206" width="18" height="54" fill="#4cc9f0" opacity="0.5"/>
+  <rect x="228" y="206" width="18" height="54" fill="#4cc9f0" opacity="0.5"/>
+  <text x="200" y="344" text-anchor="middle" font-family="monospace" font-size="22" fill="#b8c1df">taruh foto.jpg di assets/</text>
 </svg>
