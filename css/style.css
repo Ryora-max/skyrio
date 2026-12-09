@@ -1393,3 +1393,9 @@ section { scroll-margin-top: 84px; }
   .bp-stub { padding: 12px 16px; justify-content: flex-start; }
   .fd-item + .fd-item::before { display: none; }
 }
+
+/* — 8. Ruang bersih: pesawat tidak lagi menabrak intro perjalanan — */
+.journey { margin-top: clamp(64px, 9vh, 110px); }
+@media (max-width: 768px) {
+  .journey { margin-top: 40px; }
+}
