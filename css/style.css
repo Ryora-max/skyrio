@@ -1261,42 +1261,6 @@ footer p + p { margin-top: 6px; }
   fill: rgba(200, 215, 255, 0.75);
 }
 
-/* — landasan pacu: ujung perjalanan — */
-.runway {
-  position: relative;
-  width: min(460px, 84vw);
-  height: 118px;
-  margin: 44px auto 6px;
-  clip-path: polygon(32% 0, 68% 0, 100% 100%, 0 100%);
-  background: linear-gradient(180deg, rgba(28, 38, 84, 0.3), rgba(6, 10, 30, 0.75));
-}
-.rw-cl {
-  position: absolute;
-  left: 50%;
-  top: 4px;
-  bottom: 0;
-  width: 5px;
-  translate: -50%;
-  background: repeating-linear-gradient(180deg, rgba(255, 238, 190, 0.95) 0 14px, transparent 14px 30px);
-}
-.runway::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    repeating-linear-gradient(180deg, rgba(150, 205, 255, 0.95) 0 4px, transparent 4px 26px) 10px 0 / 5px 100% no-repeat,
-    repeating-linear-gradient(180deg, rgba(150, 205, 255, 0.95) 0 4px, transparent 4px 26px) calc(100% - 10px) 0 / 5px 100% no-repeat;
-  animation: runway-glow 3s ease-in-out infinite;
-}
-@keyframes runway-glow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-
-/* anchor scroll: beri ruang nav sticky di atas judul section */
-section { scroll-margin-top: 84px; }
-
-/* teks malam tetap terbaca walau melintas di atas bulan terang */
-#kontak h2, #kontak .sec-lede, #kontak .sec-kicker {
-  text-shadow: 0 1px 16px rgba(5, 8, 28, 0.6), 0 0 4px rgba(5, 8, 28, 0.4);
-}
 
 @media (max-width: 768px) {
   .week { flex-direction: column; }
@@ -1316,7 +1280,7 @@ section { scroll-margin-top: 84px; }
   .cs-label { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cs-stars circle, .runway::after { animation: none; }
+  .cs-stars circle { animation: none; }
 }
 
 /* ════════════ PRECISION PASS — premium & rapi ════════════
@@ -1400,43 +1364,3 @@ section { scroll-margin-top: 84px; }
   .journey { margin-top: 40px; }
 }
 
-/* — 9. Runway v2: lampu landasan malam horizontal, bukan trapezoid — */
-.runway {
-  clip-path: none;
-  width: min(560px, 86vw);
-  height: 54px;
-  margin: 48px auto 10px;
-  background: linear-gradient(180deg, transparent, rgba(150, 205, 255, 0.05));
-  border-radius: 8px;
-}
-.rw-cl {
-  left: 7%;
-  right: 7%;
-  top: 50%;
-  bottom: auto;
-  width: auto;
-  height: 3px;
-  translate: 0 -50%;
-  background: repeating-linear-gradient(90deg, rgba(255, 238, 190, 0.9) 0 22px, transparent 22px 46px);
-}
-.runway::before {
-  content: "";
-  position: absolute;
-  left: 4%;
-  right: 4%;
-  top: 5px;
-  height: 5px;
-  background: repeating-linear-gradient(90deg, rgba(150, 205, 255, 0.95) 0 5px, transparent 5px 36px);
-  filter: drop-shadow(0 0 4px rgba(150, 205, 255, 0.8));
-  animation: runway-glow 3s ease-in-out infinite;
-}
-.runway::after {
-  inset: auto;
-  left: 4%;
-  right: 4%;
-  bottom: 5px;
-  height: 5px;
-  background: repeating-linear-gradient(90deg, rgba(150, 205, 255, 0.95) 0 5px, transparent 5px 36px);
-  filter: drop-shadow(0 0 4px rgba(150, 205, 255, 0.8));
-  animation: runway-glow 3s ease-in-out infinite reverse;
-}
