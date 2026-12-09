@@ -1318,3 +1318,78 @@ section { scroll-margin-top: 84px; }
 @media (prefers-reduced-motion: reduce) {
   .cs-stars circle, .runway::after { animation: none; }
 }
+
+/* ════════════ PRECISION PASS — premium & rapi ════════════
+   Prinsip: tepi konsisten, ritme seragam, tidak ada elemen
+   yang bertabrakan. Konsep langit tetap — eksekusi dinaikkan. */
+
+/* — 1. Perjalanan: kartu sejajar presisi ke garis tengah — */
+@media (min-width: 769px) {
+  .week { width: calc(50% - 54px); }
+  .week:nth-child(odd) { align-self: flex-start; margin-left: 0; }
+  .week:nth-child(even) { align-self: flex-end; margin-right: 0; }
+  .weeks { gap: 52px; }
+}
+
+/* — 2. Stub boarding pass: ritme konsisten, barcode lepas dari badge — */
+.bp-stub { gap: 12px; padding: 22px 10px 20px; justify-content: flex-start; padding-top: 26px; }
+.bp-airline { margin-bottom: 2px; }
+.bp-code { height: 18px; width: 76%; margin-top: auto; }
+.bp-route svg { rotate: 90deg; }
+
+/* — 3. Kartu proyek: struktur dalam yang rapi — */
+.project { display: flex; flex-direction: column; }
+.project header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 14px 20px;
+  flex-wrap: wrap;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--card-border);
+  margin-bottom: 18px;
+  transition: border-color 0.4s linear;
+}
+.project-lede { margin-bottom: 22px; }
+.project-body { row-gap: 22px; }
+.project .stack {
+  margin-top: auto;
+  padding-top: 18px;
+  border-top: 1px solid var(--card-border);
+  transition: border-color 0.4s linear;
+}
+
+/* — 4. Ritme heading section yang seragam — */
+.sec-kicker { margin-bottom: 14px; }
+.sec-lede { margin-top: 14px; max-width: 62ch; }
+
+/* — 5. Strip statistik: pemisah antar angka yang presisi — */
+.flight-data { gap: clamp(30px, 5vw, 64px); }
+.fd-item { position: relative; padding-inline: clamp(4px, 1vw, 12px); }
+.fd-item + .fd-item::before {
+  content: "";
+  position: absolute;
+  left: calc(clamp(30px, 5vw, 64px) / -2);
+  top: 18%;
+  bottom: 18%;
+  width: 1px;
+  background: var(--ink-soft);
+  opacity: 0.45;
+}
+
+/* — 6. Hover halus yang premium: kartu terangkat 2px — */
+.project, .week, .contact-card {
+  transition: background 0.4s linear, border-color 0.4s linear,
+    opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 0.9, 0.32, 1),
+    box-shadow 0.25s ease;
+}
+@media (hover: hover) {
+  .project:hover, .contact-card:hover { translate: 0 -2px; }
+  .week:hover { translate: 0 -2px; }
+}
+
+/* — 7. Mobile: stub atas tetap rapi — */
+@media (max-width: 768px) {
+  .bp-stub { padding: 12px 16px; justify-content: flex-start; }
+  .fd-item + .fd-item::before { display: none; }
+}
